@@ -19,6 +19,30 @@ This will help you create your own tenant and generate client id and secret key 
 * Select VCAP_APPLICATION value from the System Variables. Minify it with https://jsonformatter.org  and replace the content with the value of VCAP_APPLICATION in worker-icell-noauth.env.
 * Select VCAP_SERVICES value from the System Variables. Minify it with https://jsonformatter.org  and replace the content with the value of VCAP_SERVICES in worker-icell-noauth.env.
 
+* To disable authentication for HTTP we need to do two things :- 
+  1. Disable authentication in Environment variables by putting value of **HTTP_AUTH_ENABLED=false**
+  2. Open the stack.worker_cf.karaf.war downloaded from the build pipeline and then open com.sap.it.rt.adapter.https.http.component jar in it.
+Open web.xml present inside WEB-INF folder. Remove the authentication filters from the web.xml. Remove both the tags filter and filter-mapping from web.xml.
+
+## Running Docker image
+* open cmd
+* Navigate to the folder where your docker image is present cd ****/worker-cell
+* Enter `docker build -t worker-icell .` command in your cmd  to build your docker image.
+* Once your docker build is finished successfully , run your docker image using `docker run -p 8085:8080 --name worker-icell --env-file "<path to enviornment Variable file>" worker-icell:latest` command .
+* Open another cmd tab and navigate into your docker container you have just started using `docker -it worker-icell bash` command.
+* To go into your karaf runtime enter `opt/karaf/bin/client` command inside your docker container . This will start your karaf runtime .
+* If you want to list out the bundles in Karaf runtime , Enter `list` command inside your karaf runtime. 
+
+## To Invoke iflow end point using Postman.
+* Since we have disabled HTTP_AUTH_ENABLED inside environment variables , we dont need any authentication to invoke HTTP endpoint in postman. 
+* Download/create a simple iflow  
+
+
+
+
+
+
+
 
  
 
