@@ -26,7 +26,7 @@ Open web.xml present inside WEB-INF folder. Remove the authentication filters fr
 
 ## Running Docker image
 * open cmd
-* Navigate to the folder where your docker image is present cd ****/worker-cell
+* Navigate to the folder where your docker image is present `cd ****/worker-cell`
 * Enter `docker build -t worker-icell .` command in your cmd  to build your docker image.
 * Once your docker build is finished successfully , run your docker image using `docker run -p 8085:8080 --name worker-icell --env-file "<path to enviornment Variable file>" worker-icell:latest` command .
 * Open another cmd tab and navigate into your docker container you have just started using `docker -it worker-icell bash` command.
