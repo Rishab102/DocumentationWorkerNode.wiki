@@ -35,7 +35,10 @@ Open web.xml present inside WEB-INF folder. Remove the authentication filters fr
 
 ## To Invoke iflow end point using Postman.
 * Since we have disabled HTTP_AUTH_ENABLED inside environment variables , we dont need any authentication to invoke HTTP endpoint in postman. 
-* Download/create a simple iflow  
+* Download iflow from https://github.com/Rishab102/DocumentationWorkerNode or create a simple HTTP based integration flow and try invoking the endpoint from your postman using the localhost .
+* For eg:- `http://localhost:8085/http/icellhttp` Hit this endpoint in your postman and test the response. 
+
+
 
 
 
