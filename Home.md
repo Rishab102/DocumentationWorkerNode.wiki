@@ -7,3 +7,5 @@ This will help you create your own tenant and generate client id and secret key 
 * Download Dockerfile, logback.xml from the repo.
 * Download the latest worker war from CICD Pipeline http://nexus.wdf.sap.corp:8081/nexus/content/repositories/build.milestones/com/sap/it/node/stack.worker_cf.karaf
 * Create a project Structure as follows:-
+
+![](https://github.com/Rishab102/DocumentationWorkerNode/blob/main/FolderStructure.PNG)
