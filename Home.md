@@ -24,6 +24,12 @@ This will help you create your own tenant and generate client id and secret key 
   2. Open the stack.worker_cf.karaf.war downloaded from the build pipeline and then open com.sap.it.rt.adapter.https.http.component jar in it.
 Open web.xml present inside WEB-INF folder. Remove the authentication filters from the web.xml. Remove both the tags filter and filter-mapping from web.xml.
 
+## Setting up Docker in your Local
+* Download docker from docker official website-> https://docs.docker.com/docker-for-windows/install
+* Install docker with all the default options in place.
+* In case docker for windows is failing to start or hanging even after restart of your system , check if MVISION EDR is not getting installed in your machine automatically.
+* Uninstall MVISION EDR from your system and then restart your system. Due to some compatible issues we need to perform this step. 
+
 ## Running Docker image
 * open cmd
 * Navigate to the folder where your docker image is present `cd ****/worker-cell`
