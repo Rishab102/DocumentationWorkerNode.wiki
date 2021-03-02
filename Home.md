@@ -23,6 +23,9 @@ This will help you create your own tenant and generate client id and secret key 
   1. Disable authentication in Environment variables by putting value of **HTTP_AUTH_ENABLED=false**
   2. Open the stack.worker_cf.karaf.war downloaded from the build pipeline and then open com.sap.it.rt.adapter.https.http.component jar in it.
 Open web.xml present inside WEB-INF folder. Remove the authentication filters from the web.xml. Remove both the tags filter and filter-mapping from web.xml.
+  3. Your web.xml should look like this :- 
+    ![](https://github.com/Rishab102/DocumentationWorkerNode/blob/main/webXml.PNG)
+
 
 ## Setting up Docker in your Local
 * Download docker from docker official website-> https://docs.docker.com/docker-for-windows/install
