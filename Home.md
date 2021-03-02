@@ -19,7 +19,7 @@ This will help you create your own tenant and generate client id and secret key 
 * Select VCAP_APPLICATION value from the System Variables. Minify it with https://jsonformatter.org  and replace the content with the value of VCAP_APPLICATION in worker-icell-noauth.env.
 * Select VCAP_SERVICES value from the System Variables. Minify it with https://jsonformatter.org  and replace the content with the value of VCAP_SERVICES in worker-icell-noauth.env.
 
-* **(Optional Step)**To disable authentication for HTTP we need to do two things :- 
+* **(Optional Step)** To disable authentication for HTTP we need to do two things :- 
   1. Disable authentication in Environment variables by putting value of **HTTP_AUTH_ENABLED=false**
   2. Open the stack.worker_cf.karaf.war downloaded from the build pipeline and then open com.sap.it.rt.adapter.https.http.component jar in it.
 Open web.xml present inside WEB-INF folder. Remove the authentication filters from the web.xml. Remove both the tags filter and filter-mapping from web.xml.
